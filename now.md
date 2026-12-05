@@ -21,7 +21,7 @@ description: What Pabasara Mahindapala is working on, reading, and thinking abou
       <div class="now-card-icon" aria-hidden="true">💼</div>
       <div class="now-card-body">
         <h2 class="now-card-label">Day job</h2>
-        <p>Senior Software Engineer at <a href="https://wso2.com/about/team/pabasara-mahindapala/" target="_blank" rel="noopener noreferrer">WSO2</a>, focused on Identity and Access Management and enterprise integration. Most of what I know about OIDC, Oauth2, federation, and IAM comes from this work.</p>
+        <p>Senior Software Engineer at <a href="https://choreolabs.com/about/team/pabasara-mahindapala/" target="_blank" rel="noopener noreferrer">Choreo Labs</a> (<a href="https://choreolabs.com/news/wso2-is-now-choreo-labs/" target="_blank" rel="noopener noreferrer">formerly WSO2</a>), focused on Identity and Access Management and enterprise integration. Most of what I know about OIDC, Oauth2, federation, and IAM comes from this work.</p>
       </div>
     </div>
 
@@ -56,7 +56,7 @@ description: What Pabasara Mahindapala is working on, reading, and thinking abou
         <h2 class="now-card-label">Reading</h2>
         <p>Reading the latest <a href="https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization" target="_blank" rel="noopener noreferrer">MCP authorization spec</a> and how different identity providers support it.</p>
         <p>Comparing what each provider actually implements against what the spec expects of an MCP authorization server, and where the gaps are.</p>
-        <p>Alongside that, how enterprises govern AI agents once they move past pilots: who an agent is, what it is allowed to do, and who can stop it. It ties straight into <a href="https://wso2.com/agent-platform/agent-manager/" target="_blank" rel="noopener noreferrer">WSO2 Agent Manager</a>, open control plane for agents.</p>
+        <p>Alongside that, how enterprises govern AI agents once they move past pilots: who an agent is, what it is allowed to do, and who can stop it. It ties straight into <a href="https://choreolabs.com/agent-manager/" target="_blank" rel="noopener noreferrer">Choreo Labs Agent Manager</a>, open control plane for agents.</p>
         <!-- That means the OpenID Foundation's <a href="https://openid.net/openid-foundation-advances-authorization-for-the-agent-era-with-new-authzen-working-group-drafts/" target="_blank" rel="noopener noreferrer">AuthZEN profile for MCP tool authorization</a> and the <a href="https://genai.owasp.org/2025/12/09/owasp-top-10-for-agentic-applications-the-benchmark-for-agentic-security-in-the-age-of-autonomous-ai/" target="_blank" rel="noopener noreferrer">OWASP Top 10 for Agentic Applications</a> -->
       </div>
     </div>

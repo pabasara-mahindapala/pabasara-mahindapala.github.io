@@ -5,6 +5,9 @@ published: true
 description: "Free, Unlimited Tab Autocomplete with Continue and Ollama running Qwen2.5-Coder 1.5B locally: using only 1.3 GB."
 categories: [ai]
 tags: [ai, productivity, open-source]
+cross_posts:
+  - platform: medium
+    url: https://medium.com/towardsdev/unlimited-tab-autocomplete-with-a-locally-run-model-ce2519e272fc
 hero: /public/images/local-tab-autocomplete-continue-ollama/hero.jpg
 ---
 
