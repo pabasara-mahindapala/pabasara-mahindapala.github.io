@@ -19,8 +19,8 @@
   status: reference
 
 # - name: custom-account-lock-handler
-#   description: Custom OSGi bundle for WSO2 Identity Server that replaces the default AccountLockHandler with per-method locking rules - permanent lock after three failed password attempts, temporary lock after three failed OTP attempts. Built to satisfy a real production requirement where WSO2 IS's built-in handler couldn't differentiate between authentication methods.
-#   tech: [Java, WSO2 Identity Server, OSGi, Authentication]
+#   description: Custom OSGi bundle for Choreo Labs Identity Server that replaces the default AccountLockHandler with per-method locking rules - permanent lock after three failed password attempts, temporary lock after three failed OTP attempts. Built to satisfy a real production requirement where Choreo Labs IS's built-in handler couldn't differentiate between authentication methods.
+#   tech: [Java, Choreo Labs Identity Server, OSGi, Authentication]
 #   url: https://github.com/pabasara-mahindapala/custom-account-lock-handler
 #   blog_post: /writing/customizing-account-locking-rules-in-wso2-identity-server/
 #   status: reference

@@ -12,8 +12,8 @@
     "$msedge" --headless=new --disable-gpu \
       --window-size=1200,630 --hide-scrollbars \
       --virtual-time-budget=5000 --force-device-scale-factor=1 \
-      --screenshot="$(cygpath -w public/og-default.png)" \
-      "file:///$(cygpath -w scripts/og-card.html)"
+      --screenshot="$(cygpath -aw public/og-default.png)" \
+      "file:///$(cygpath -am scripts/og-card.html)"
 
   Key flags:
     --window-size=1200,630   exact OG dimensions
@@ -175,7 +175,7 @@
     </div>
 
     <div class="bottom">
-      <div class="role">Senior Software Engineer&nbsp;·&nbsp;WSO2</div>
+      <div class="role">Senior Software Engineer&nbsp;·&nbsp;Choreo Labs</div>
     </div>
   </div>
 </body>

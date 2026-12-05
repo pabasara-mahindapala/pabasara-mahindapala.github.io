@@ -1,7 +1,7 @@
 ---
 layout: page
 title: About
-description: About Pabasara Mahindapala, Senior Software Engineer at WSO2 specialising in identity and access management and enterprise integration.
+description: About Pabasara Mahindapala, Senior Software Engineer at Choreo Labs specialising in identity and access management and enterprise integration.
 published: true
 ---
 
@@ -9,9 +9,9 @@ published: true
 
 <img itemprop="image" class="profile-image" src="{{ site.avatar }}" alt="Pabasara Mahindapala">
 
-I'm <span itemprop="name">Pabasara Mahindapala</span>, a <span itemprop="jobTitle">Senior Software Engineer</span> at <span itemprop="worksFor" itemscope itemtype="https://schema.org/Organization"><a href="https://wso2.com/about/team/pabasara-mahindapala/" itemprop="url"><span itemprop="name">WSO2</span></a></span>, based in Colombo, Sri Lanka.
+I'm <span itemprop="name">Pabasara Mahindapala</span>, a <span itemprop="jobTitle">Senior Software Engineer</span> at <span itemprop="worksFor" itemscope itemtype="https://schema.org/Organization"><a href="https://choreolabs.com/about/team/pabasara-mahindapala/" itemprop="url"><span itemprop="name">Choreo Labs</span></a></span> (<a href="https://choreolabs.com/news/wso2-is-now-choreo-labs/">formerly WSO2</a>), based in Colombo, Sri Lanka.
 
-I spend most of my working hours helping organisations implement and optimise their Identity and Access Management and enterprise integration solutions, primarily with WSO2 products.
+I spend most of my working hours helping organisations implement and optimise their Identity and Access Management and enterprise integration solutions, primarily with Choreo Labs products.
 
 </div>
 

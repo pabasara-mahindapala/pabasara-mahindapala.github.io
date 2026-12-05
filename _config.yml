@@ -7,9 +7,9 @@ permalink: /writing/:title/
 
 # Site
 title:       Pabasara Mahindapala
-tagline:     Senior Software Engineer at WSO2
+tagline:     Senior Software Engineer at Choreo Labs
 description: >
-  Senior Software Engineer at WSO2, specialising in identity and access management
+  Senior Software Engineer at Choreo Labs, specialising in identity and access management
   and enterprise integration. Writing about IAM, AI agents, and what breaks in production.
 url:     https://pabasara-mahindapala.github.io
 baseurl: ""
